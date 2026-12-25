@@ -1,0 +1,20 @@
+{
+  "name": "langchain_cli",
+  "package": "langchain-cli",
+  "version": "1.0.0",
+  "title": "مكتبة langchain_cli للغة APL",
+  "description": "مكتبة langchain_cli للغة APL. كلمات عربية للغة APL تلف حزمة langchain_cli.",
+  "entry": "langchain_cli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langchain-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langchain_cli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_cli"
+}
